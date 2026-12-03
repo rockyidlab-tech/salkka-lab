@@ -2,6 +2,9 @@
 // 순서 = 화면 순서(최신 영상이 위). no: 페이지 안 번호 / category: 영상 카테고리 / rank: 영상 속 판매량 순위
 // link: 쿠팡 파트너스 링크(null 이면 링크 제공 제한 안내) / video: 쇼츠 주소 / image: img/ 아래 상품 사진
 window.PRODUCTS = [
+  { no: 205, category: "전동칫솔", rank: 1, name: "필립스 소닉케어 3100 시리즈 전동칫솔 HX4031/32 블랙", price: 48840, oneLine: "리뷰가 셋 중 가장 많아요", date: "2026-12-03", image: "img/e71_1.jpg", link: "https://link.coupang.com/a/jbedq42doa", video: "#", showFrom: "2026-12-06T10:30:00+09:00" },
+  { no: 206, category: "전동칫솔", rank: 2, name: "오랄비 바이탈리티 초미세모 전동칫솔 D100 화이트", price: 26160, oneLine: "잇몸 이야기가 가장 많은 후기예요", date: "2026-12-03", image: "img/e71_2.jpg", link: "https://link.coupang.com/a/jbeen7Q2Zo", video: "#", showFrom: "2026-12-06T10:30:00+09:00" },
+  { no: 207, category: "전동칫솔", rank: 3, name: "오랄비 DB5 배터리 전동칫솔 3750 화이트", price: 7890, oneLine: "셋 중 가장 싸요", date: "2026-12-03", image: "img/e71_3.jpg", link: "https://link.coupang.com/a/jbeeHZVxiC", video: "#", showFrom: "2026-12-06T10:30:00+09:00" },
   { no: 202, category: "로봇청소기", rank: 1, name: "LG전자 코드제로 R5 로봇청소기 R585WKA", price: 508360, oneLine: "셋 중 가장 싸요", date: "2026-12-01", image: "img/e70_1.jpg", link: "https://link.coupang.com/a/i7HYed5Blc", video: "https://youtube.com/shorts/qw7DX2K6fxE", showFrom: "2026-12-05T10:30:00+09:00" },
   { no: 203, category: "로봇청소기", rank: 2, name: "로보락 S10 MaxV Ultra 로봇청소기", price: 1485000, oneLine: "4점 이상 비율이 셋 중 가장 높아요(97%)", date: "2026-12-01", image: "img/e70_2.jpg", link: "https://link.coupang.com/a/i7HYL28xSC", video: "https://youtube.com/shorts/qw7DX2K6fxE", showFrom: "2026-12-05T10:30:00+09:00" },
   { no: 204, category: "로봇청소기", rank: 3, name: "로보락 로봇청소기 S9 MaxV Ultra", price: 1190000, oneLine: "리뷰가 셋 중 가장 많아요", date: "2026-12-01", image: "img/e70_3.jpg", link: "https://link.coupang.com/a/i7HZjiftMi", video: "https://youtube.com/shorts/qw7DX2K6fxE", showFrom: "2026-12-05T10:30:00+09:00" },
